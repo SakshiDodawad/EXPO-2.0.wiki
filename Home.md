@@ -24,7 +24,7 @@
 
 
 ### Task 3: Junction for the score given
-|Design No. |Objective|Score allotted| Junction for the score|
+ |Objective|Score allotted| Junction for the score|
 |---------|--------------|-----------------------|
 |Safety|	DATUM|	REFERENCE MODEL|
 |Ease of use|	DATUM	|REFERENCE MODEL|
